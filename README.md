@@ -33,27 +33,27 @@ Total: **115,834** lines of code across **451** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.1` (2026-07-17)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 57,545 · **Forks**: 1,812 · **Open issues**: 4,676 · **Contributors**: 471
+- **Stars**: 57,602 · **Forks**: 1,813 · **Open issues**: 4,678 · **Contributors**: 472
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2610 · **Open PRs**: 68 · **Closed issues**: 3386 · **Open issues**: 1290 · **Commits**: 5003
+- **Releases**: 30 · **Merged PRs**: 2612 · **Open PRs**: 68 · **Closed issues**: 3386 · **Open issues**: 1292 · **Commits**: 5005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 19 | 14 | 15 | 31 | 21 |
-| last60d | 2026-10-01 | 0 | 49 | 28 | 34 | 68 | 60 |
-| 90d | 2026-09-01 | 0 | 78 | 37 | 58 | 101 | 112 |
-| last180d | 2026-06-03 | 3 | 199 | 51 | 170 | 195 | 245 |
-| 360d | 2025-12-05 | 4 | 489 | 64 | 427 | 382 | 746 |
-| last720d | 2024-12-10 | 11 | 1163 | 67 | 1106 | 796 | 1538 |
+| 30d | 2026-11-01 | 0 | 21 | 13 | 15 | 32 | 23 |
+| last60d | 2026-10-02 | 0 | 51 | 28 | 31 | 70 | 62 |
+| 90d | 2026-09-02 | 0 | 79 | 37 | 58 | 102 | 114 |
+| last180d | 2026-06-04 | 3 | 197 | 51 | 165 | 195 | 247 |
+| 360d | 2025-12-06 | 4 | 490 | 64 | 425 | 383 | 748 |
+| last720d | 2024-12-11 | 11 | 1162 | 67 | 1105 | 798 | 1539 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for typst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:19:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:34:55Z._
