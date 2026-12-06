@@ -38,22 +38,22 @@ Total: **118,602** lines of code across **454** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 57,742 · **Forks**: 1,824 · **Open issues**: 4,686 · **Contributors**: 472
+- **Stars**: 57,772 · **Forks**: 1,826 · **Open issues**: 4,689 · **Contributors**: 472
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2614 · **Open PRs**: 76 · **Closed issues**: 3395 · **Open issues**: 1291 · **Commits**: 5012
+- **Releases**: 30 · **Merged PRs**: 2614 · **Open PRs**: 77 · **Closed issues**: 3396 · **Open issues**: 1293 · **Commits**: 5012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 21 | 21 | 20 | 28 | 26 |
-| last60d | 2026-10-06 | 0 | 51 | 35 | 36 | 67 | 66 |
-| 90d | 2026-09-06 | 0 | 76 | 45 | 58 | 102 | 121 |
-| last180d | 2026-06-08 | 3 | 183 | 58 | 168 | 194 | 254 |
-| 360d | 2025-12-10 | 4 | 485 | 72 | 423 | 384 | 755 |
-| last720d | 2024-12-15 | 11 | 1158 | 75 | 1107 | 799 | 1541 |
+| 30d | 2026-11-06 | 0 | 20 | 21 | 21 | 27 | 0 |
+| last60d | 2026-10-07 | 0 | 50 | 36 | 36 | 69 | 0 |
+| 90d | 2026-09-07 | 0 | 72 | 45 | 57 | 101 | 0 |
+| last180d | 2026-06-09 | 3 | 174 | 59 | 165 | 195 | 0 |
+| 360d | 2025-12-11 | 4 | 483 | 73 | 421 | 386 | 0 |
+| last720d | 2024-12-16 | 11 | 1153 | 76 | 1107 | 800 | 1541 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for typst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:13:24Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:34:15Z._
