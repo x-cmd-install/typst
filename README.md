@@ -38,22 +38,22 @@ Total: **118,725** lines of code across **454** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 57,931 · **Forks**: 1,847 · **Open issues**: 4,707 · **Contributors**: 474
+- **Stars**: 57,952 · **Forks**: 1,848 · **Open issues**: 4,710 · **Contributors**: 474
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2619 · **Open PRs**: 85 · **Closed issues**: 3402 · **Open issues**: 1305 · **Commits**: 5017
+- **Releases**: 30 · **Merged PRs**: 2619 · **Open PRs**: 87 · **Closed issues**: 3403 · **Open issues**: 1307 · **Commits**: 5017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 12 | 28 | 17 | 27 | 17 |
-| last60d | 2026-10-19 | 0 | 43 | 41 | 32 | 68 | 51 |
-| 90d | 2026-09-19 | 0 | 66 | 53 | 53 | 106 | 102 |
-| last180d | 2026-06-21 | 1 | 158 | 67 | 150 | 187 | 233 |
-| 360d | 2025-12-23 | 3 | 473 | 80 | 404 | 389 | 740 |
-| last720d | 2024-12-28 | 11 | 1143 | 84 | 1101 | 798 | 1521 |
+| 30d | 2026-11-19 | 0 | 12 | 30 | 17 | 27 | 17 |
+| last60d | 2026-10-20 | 0 | 40 | 43 | 33 | 64 | 51 |
+| 90d | 2026-09-20 | 0 | 65 | 55 | 53 | 108 | 102 |
+| last180d | 2026-06-22 | 1 | 158 | 69 | 148 | 189 | 233 |
+| 360d | 2025-12-24 | 3 | 473 | 82 | 404 | 391 | 740 |
+| last720d | 2024-12-29 | 11 | 1143 | 86 | 1102 | 800 | 1521 |
 
 ## Release assets
 
@@ -69,6 +69,19 @@ Total: **118,725** lines of code across **454** files in the top 5 languages.
 | [typst-x86_64-pc-windows-msvc.zip](https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-pc-windows-msvc.zip) | 21.4 MiB | `native/win/x64` |
 | [typst-x86_64-unknown-linux-musl.tar.xz](https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz) | 16.7 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **138** distros on [repology.org](https://repology.org/project/typst). **59** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.15.1` | ✅ latest |
+| Homebrew | `0.15.1` | ✅ latest |
+| Nix unstable | `0.15.1` | ✅ latest |
+| Void | `0.15.1` | ✅ latest |
+| Alpine edge | `0.15.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.15.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for typst lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `typst` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +91,4 @@ Install metadata for typst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:04:31Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:12:30Z._

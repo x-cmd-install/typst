@@ -38,22 +38,22 @@ x install typst
 
 ## 流行度
 
-- **Star**: 57,931 · **Fork**: 1,847 · **开放 issue**: 4,707 · **贡献者**: 474
+- **Star**: 57,952 · **Fork**: 1,848 · **开放 issue**: 4,710 · **贡献者**: 474
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 2619 · **开放 PR**: 85 · **已关闭 issue**: 3402 · **开放 issue**: 1305 · **提交数**: 5017
+- **发布数**: 30 · **已合并 PR**: 2619 · **开放 PR**: 87 · **已关闭 issue**: 3403 · **开放 issue**: 1307 · **提交数**: 5017
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 12 | 28 | 17 | 27 | 17 |
-| last60d | 2026-10-19 | 0 | 43 | 41 | 32 | 68 | 51 |
-| 90d | 2026-09-19 | 0 | 66 | 53 | 53 | 106 | 102 |
-| last180d | 2026-06-21 | 1 | 158 | 67 | 150 | 187 | 233 |
-| 360d | 2025-12-23 | 3 | 473 | 80 | 404 | 389 | 740 |
-| last720d | 2024-12-28 | 11 | 1143 | 84 | 1101 | 798 | 1521 |
+| 30d | 2026-11-19 | 0 | 12 | 30 | 17 | 27 | 17 |
+| last60d | 2026-10-20 | 0 | 40 | 43 | 33 | 64 | 51 |
+| 90d | 2026-09-20 | 0 | 65 | 55 | 53 | 108 | 102 |
+| last180d | 2026-06-22 | 1 | 158 | 69 | 148 | 189 | 233 |
+| 360d | 2025-12-24 | 3 | 473 | 82 | 404 | 391 | 740 |
+| last720d | 2024-12-29 | 11 | 1143 | 86 | 1102 | 800 | 1521 |
 
 ## Release 资产
 
@@ -69,6 +69,19 @@ x install typst
 | [typst-x86_64-pc-windows-msvc.zip](https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-pc-windows-msvc.zip) | 21.4 MiB | `native/win/x64` |
 | [typst-x86_64-unknown-linux-musl.tar.xz](https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz) | 16.7 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/typst) 上共有 **138** 个发行版报告此项目。**59** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.15.1` | ✅ latest |
+| Homebrew | `0.15.1` | ✅ latest |
+| Nix unstable | `0.15.1` | ✅ latest |
+| Void | `0.15.1` | ✅ latest |
+| Alpine edge | `0.15.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.15.1` | ✅ latest |
+
 ## 改进这些数据
 
 typst 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `typst` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +91,4 @@ typst 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:04:32Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:12:30Z._
