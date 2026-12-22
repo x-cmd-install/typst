@@ -14,11 +14,11 @@ x install typst
 
 ## Code insight
 
-Total: **118,886** lines of code across **454** files in the top 5 languages.
+Total: **118,893** lines of code across **454** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 112,690 | 6,957 | 16,282 | 420 |
+| Rust | 112,697 | 6,961 | 16,282 | 420 |
 | Css | 2,391 | 53 | 500 | 3 |
 | JavaScript | 1,494 | 420 | 247 | 2 |
 | Toml | 1,127 | 34 | 94 | 28 |
@@ -33,27 +33,27 @@ Total: **118,886** lines of code across **454** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.1` (2026-07-17)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 57,989 · **Forks**: 1,852 · **Open issues**: 4,712 · **Contributors**: 475
+- **Stars**: 58,019 · **Forks**: 1,856 · **Open issues**: 4,714 · **Contributors**: 475
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2638 · **Open PRs**: 69 · **Closed issues**: 3412 · **Open issues**: 1300 · **Commits**: 5036
+- **Releases**: 30 · **Merged PRs**: 2644 · **Open PRs**: 66 · **Closed issues**: 3413 · **Open issues**: 1301 · **Commits**: 5042
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 21 | 18 | 18 | 25 | 28 |
-| last60d | 2026-10-22 | 0 | 49 | 29 | 36 | 61 | 53 |
-| 90d | 2026-09-22 | 0 | 79 | 40 | 54 | 105 | 105 |
-| last180d | 2026-06-24 | 1 | 173 | 52 | 147 | 185 | 249 |
-| 360d | 2025-12-26 | 3 | 492 | 63 | 411 | 384 | 753 |
-| last720d | 2024-12-31 | 11 | 1162 | 68 | 1109 | 791 | 1540 |
+| 30d | 2026-11-22 | 0 | 27 | 14 | 17 | 27 | 34 |
+| last60d | 2026-10-23 | 0 | 55 | 26 | 32 | 61 | 59 |
+| 90d | 2026-09-23 | 0 | 83 | 37 | 54 | 106 | 111 |
+| last180d | 2026-06-25 | 1 | 175 | 49 | 145 | 185 | 255 |
+| 360d | 2025-12-27 | 3 | 497 | 60 | 410 | 385 | 759 |
+| last720d | 2025-01-01 | 11 | 1168 | 65 | 1109 | 792 | 1546 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for typst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:46:39Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:47:35Z._
