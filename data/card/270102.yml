@@ -1,0 +1,145 @@
+about:
+  description: "A markup-based typesetting system that is powerful and easy to learn."
+  license: Apache-2.0
+  homepage: https://typst.app
+  head: 172df91
+  archived: false
+  latestVersion: "v0.15.1"
+  latestRelease: "v0.15.1"
+  latestPrerelease: "v0.15.0-rc.1"
+  collectedAt: 2027-01-02T07:32:43Z
+timeline:
+  created: 2019-09-24
+  lastCommit: 2026-12-21
+  lastVersion: 2026-07-17
+  lastRelease: 2026-07-17
+  lastPrerelease: 2026-06-09
+popularity:
+  star: 58224
+  watcher: 143
+  fork: 1875
+  release: 30
+  contributor: 475
+  pullRequest: 3405
+  issue: 4728
+language:
+  Rust: 5615859
+  Typst: 970953
+  JavaScript: 25128
+  TypeScript: 20520
+  CSS: 13437
+  Dockerfile: 1872
+totalBytes: 6647769
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 15
+    openPR: 20
+    closedIssue: 9
+    openIssue: 33
+    commit: 30
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 43
+    openPR: 30
+    closedIssue: 30
+    openIssue: 62
+    commit: 57
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 76
+    openPR: 42
+    closedIssue: 47
+    openIssue: 102
+    commit: 100
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 169
+    openPR: 55
+    closedIssue: 132
+    openIssue: 185
+    commit: 243
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 492
+    openPR: 69
+    closedIssue: 398
+    openIssue: 391
+    commit: 739
+  last720d:
+    since: 2025-01-12
+    release: 11
+    mergedPR: 1150
+    openPR: 74
+    closedIssue: 1099
+    openIssue: 796
+    commit: 1529
+total:
+  release: 30
+  mergedPR: 2644
+  openPR: 75
+  closedIssue: 3416
+  openIssue: 1312
+  commit: 5042
+---
+path: /home/runner/.x-repo/github.com/typst/typst
+collectedAt: 2027-01-02T07:32:56Z
+loc:
+  Rust:
+    code: 112697
+    comments: 6961
+    blanks: 16282
+    files: 420
+  Css:
+    code: 2391
+    comments: 53
+    blanks: 500
+    files: 3
+  JavaScript:
+    code: 1494
+    comments: 420
+    blanks: 247
+    files: 2
+  Toml:
+    code: 1127
+    comments: 34
+    blanks: 94
+    files: 28
+  TypeScript:
+    code: 584
+    comments: 55
+    blanks: 70
+    files: 1
+  Json:
+    code: 562
+    comments: 0
+    blanks: 0
+    files: 5
+  Dockerfile:
+    code: 38
+    comments: 1
+    blanks: 8
+    files: 1
+  Markdown:
+    code: 0
+    comments: 782
+    blanks: 161
+    files: 8
+  Text:
+    code: 0
+    comments: 5849
+    blanks: 0
+    files: 136
+total:
+  code: 118950
+  comments: 41911
+  blanks: 21599
+  files: 604
+---
+
+---
